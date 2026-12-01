@@ -4,4 +4,6 @@ t(5) = 3.34, p = .020) and motivation (B = 0.07, t(5) = 2.70, p = .043) were sig
 B) A Pearson correlation analysis revealed a significant positive correlation between study time and grades, r(6) = .78, p = .022. However, neither the correlation between 
 study time and motivation, r(6) = .31, p = .461, nor the correlation between grades and motivation, r(6) = .70, p = .055, was statistically significant.
 
-C) 
+C) A multiple linear regression was conducted to examine whether motivation moderated the relationship between study time and grades. The overall model was not statistically 
+significant, F(3, 4) = 5.75, p = .062, R² = .812. The interaction between study time and motivation was not statistically significant, B = −4.11, t(4) = −1.36, p = .246, 
+suggesting there is not a moderating effect of motivation.
