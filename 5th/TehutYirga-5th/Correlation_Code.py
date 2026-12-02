@@ -9,4 +9,4 @@ df = pd.DataFrame({
 
 #result=pg.corr(df["studyTime"],df["motivation"])
 
-result=pg.corr(df["grade"],df["motivation"])
+#result=pg.corr(df["grade"],df["motivation"])
