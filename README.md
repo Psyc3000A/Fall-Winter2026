@@ -21,4 +21,7 @@ Datasets, supporting files, and resources for PSYC 3000.
 [Open the Statistics Lab](https://qcbm-spyss.share.connect.posit.cloud/)
 
 ### Backup App
+[Open the Backup App](https://ahmadsohrabi1-spyss.share.connect.posit.cloud/)
+
+### Backup App (not updated)
 [Open the Backup App](https://cognitivescience-psyc3000.hf.space/)
