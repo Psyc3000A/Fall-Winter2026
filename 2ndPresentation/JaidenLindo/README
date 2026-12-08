@@ -1,1 +1,22 @@
+Paper: Chang, X., Yang, Z., Meng, S., Liu, Z., Deng, J., Li, P., Lin, X., Shi, L., Wang, S., Li, T., Lu, L., Jia, T., Sun, Y., & Shi, J. (2026). The protective role of memory suppression in psychological resilience among young adults with childhood trauma. Molecular Psychiatry. https://doi.org/10.1038/s41380-026-03795-x
+Participant-level data are not public.  Authors' code: https://github.com/yangzhengyu1017/memory-suppression-resilience
+
+Three percentages don’t exactly match their counts in Table 1: Trauma female (559/1298 = 43.07%, printed 43.20%), Non-Trauma social support <6 (1016/1616 = 62.87%, printed 62.82%) and Trauma loan (646/1298 = 49.77%, printed 49.92%). The row labelled "Smoking" in Table 2 shows over 90% in every group 
+
+
+Column
+Meaning
+Variable, level
+Characteristics and category
+group
+Group and its size
+Count, percent
+For categorical variables
+Mean, sd
+For continuous variables
+Table
+Between-group p values
+P value
+Table 1 (online survey) or table 2 (fMRI sample)
+
 
