@@ -1,0 +1,141 @@
+table,variable,level,group,group_n,count,percent,mean,sd,p_value
+Table 1,Age (years),,Non-Trauma,1616,,,22.79,2.86,<0.001
+Table 1,Age (years),,Trauma,1298,,,23.31,3.06,<0.001
+Table 1,Gender,Female,Non-Trauma,1616,903,55.88,,,<0.001
+Table 1,Gender,Female,Trauma,1298,559,43.2,,,<0.001
+Table 1,Ethnicity,Han,Non-Trauma,1616,1510,93.44,,,0.73
+Table 1,Ethnicity,Han,Trauma,1298,1217,93.76,,,0.73
+Table 1,Birthplace,City,Non-Trauma,1616,875,54.15,,,0.08
+Table 1,Birthplace,City,Trauma,1298,733,56.47,,,0.08
+Table 1,Birthplace,Town & countryside,Non-Trauma,1616,741,45.85,,,0.08
+Table 1,Birthplace,Town & countryside,Trauma,1298,565,43.53,,,0.08
+Table 1,Marital status,Married,Non-Trauma,1616,1496,92.57,,,<0.001
+Table 1,Marital status,Married,Trauma,1298,1094,84.28,,,<0.001
+Table 1,Marital status,Other,Non-Trauma,1616,120,7.43,,,<0.001
+Table 1,Marital status,Other,Trauma,1298,204,15.72,,,<0.001
+Table 1,Social support,>=6,Non-Trauma,1616,600,37.13,,,<0.001
+Table 1,Social support,>=6,Trauma,1298,259,19.95,,,<0.001
+Table 1,Social support,<6,Non-Trauma,1616,1016,62.82,,,<0.001
+Table 1,Social support,<6,Trauma,1298,1039,80.05,,,<0.001
+Table 1,Loan,Yes,Non-Trauma,1616,426,26.36,,,<0.001
+Table 1,Loan,Yes,Trauma,1298,646,49.92,,,<0.001
+Table 1,Parenting style - Father,Authoritative,Non-Trauma,1616,1175,72.71,,,<0.001
+Table 1,Parenting style - Father,Authoritative,Trauma,1298,458,35.29,,,<0.001
+Table 1,Parenting style - Father,Authoritarian,Non-Trauma,1616,158,9.78,,,<0.001
+Table 1,Parenting style - Father,Authoritarian,Trauma,1298,275,21.19,,,<0.001
+Table 1,Parenting style - Father,Neglectful,Non-Trauma,1616,122,7.55,,,<0.001
+Table 1,Parenting style - Father,Neglectful,Trauma,1298,312,24.04,,,<0.001
+Table 1,Parenting style - Father,Permissive,Non-Trauma,1616,70,4.33,,,<0.001
+Table 1,Parenting style - Father,Permissive,Trauma,1298,142,10.94,,,<0.001
+Table 1,Parenting style - Father,Other,Non-Trauma,1616,91,5.63,,,<0.001
+Table 1,Parenting style - Father,Other,Trauma,1298,111,8.54,,,<0.001
+Table 1,Parenting style - Mother,Authoritative,Non-Trauma,1616,1230,76.11,,,<0.001
+Table 1,Parenting style - Mother,Authoritative,Trauma,1298,471,36.29,,,<0.001
+Table 1,Parenting style - Mother,Authoritarian,Non-Trauma,1616,203,12.56,,,<0.001
+Table 1,Parenting style - Mother,Authoritarian,Trauma,1298,319,24.58,,,<0.001
+Table 1,Parenting style - Mother,Neglectful,Non-Trauma,1616,42,2.6,,,<0.001
+Table 1,Parenting style - Mother,Neglectful,Trauma,1298,168,12.94,,,<0.001
+Table 1,Parenting style - Mother,Permissive,Non-Trauma,1616,88,5.45,,,<0.001
+Table 1,Parenting style - Mother,Permissive,Trauma,1298,257,19.8,,,<0.001
+Table 1,Parenting style - Mother,Other,Non-Trauma,1616,53,3.28,,,<0.001
+Table 1,Parenting style - Mother,Other,Trauma,1298,83,6.39,,,<0.001
+Table 1,Parenting style - Other caregivers,Authoritative,Non-Trauma,1616,820,50.74,,,<0.001
+Table 1,Parenting style - Other caregivers,Authoritative,Trauma,1298,352,27.12,,,<0.001
+Table 1,Parenting style - Other caregivers,Authoritarian,Non-Trauma,1616,42,2.6,,,<0.001
+Table 1,Parenting style - Other caregivers,Authoritarian,Trauma,1298,136,10.48,,,<0.001
+Table 1,Parenting style - Other caregivers,Neglectful,Non-Trauma,1616,233,14.42,,,<0.001
+Table 1,Parenting style - Other caregivers,Neglectful,Trauma,1298,317,24.42,,,<0.001
+Table 1,Parenting style - Other caregivers,Permissive,Non-Trauma,1616,118,7.3,,,<0.001
+Table 1,Parenting style - Other caregivers,Permissive,Trauma,1298,201,15.49,,,<0.001
+Table 1,Parenting style - Other caregivers,Other,Non-Trauma,1616,403,24.94,,,<0.001
+Table 1,Parenting style - Other caregivers,Other,Trauma,1298,292,22.49,,,<0.001
+Table 1,TCAQ,,Non-Trauma,1616,,,85.58,14.49,<0.001
+Table 1,TCAQ,,Trauma,1298,,,73.98,11.83,<0.001
+Table 1,CD-RISC-10,,Non-Trauma,1616,,,29.83,6.66,<0.001
+Table 1,CD-RISC-10,,Trauma,1298,,,25.43,7.97,<0.001
+Table 1,GSES,,Non-Trauma,1616,,,2.85,0.64,<0.001
+Table 1,GSES,,Trauma,1298,,,2.71,0.65,<0.001
+Table 1,Life satisfaction,,Non-Trauma,1616,,,7.78,1.67,<0.001
+Table 1,Life satisfaction,,Trauma,1298,,,6.96,2.03,<0.001
+Table 1,Depression,,Non-Trauma,1616,,,2.59,2.56,<0.001
+Table 1,Depression,,Trauma,1298,,,3.32,2.47,<0.001
+Table 1,Anxiety,,Non-Trauma,1616,,,3.28,2.63,<0.001
+Table 1,Anxiety,,Trauma,1298,,,3.71,2.54,<0.001
+Table 2,Age (years),,High resilience,30,,,23.33,3.42,0.10
+Table 2,Age (years),,Low resilience,31,,,22.71,2.89,0.10
+Table 2,Age (years),,Healthy control,30,,,24.33,2.45,0.10
+Table 2,Gender,Female,High resilience,30,15,50.0,,,0.67
+Table 2,Gender,Female,Low resilience,31,19,61.29,,,0.67
+Table 2,Gender,Female,Healthy control,30,16,53.33,,,0.67
+Table 2,Ethnicity,Han,High resilience,30,30,100,,,0.13
+Table 2,Ethnicity,Han,Low resilience,31,27,87.1,,,0.13
+Table 2,Ethnicity,Han,Healthy control,30,28,93.33,,,0.13
+Table 2,Birthplace,City,High resilience,30,13,43.33,,,0.16
+Table 2,Birthplace,City,Low resilience,31,17,54.84,,,0.16
+Table 2,Birthplace,City,Healthy control,30,14,46.67,,,0.16
+Table 2,Birthplace,Town & countryside,High resilience,30,17,56.67,,,0.16
+Table 2,Birthplace,Town & countryside,Low resilience,31,14,45.16,,,0.16
+Table 2,Birthplace,Town & countryside,Healthy control,30,16,53.33,,,0.16
+Table 2,Only child,Yes,High resilience,30,13,43.33,,,0.37
+Table 2,Only child,Yes,Low resilience,31,14,45.16,,,0.37
+Table 2,Only child,Yes,Healthy control,30,18,60.0,,,0.37
+Table 2,Loan,Yes,High resilience,30,7,23.33,,,0.53
+Table 2,Loan,Yes,Low resilience,31,10,32.26,,,0.53
+Table 2,Loan,Yes,Healthy control,30,11,36.66,,,0.53
+Table 2,Parenting style - Father,Authoritative,High resilience,30,5,16.67,,,0.001
+Table 2,Parenting style - Father,Authoritative,Low resilience,31,8,25.81,,,0.001
+Table 2,Parenting style - Father,Authoritative,Healthy control,30,22,73.33,,,0.001
+Table 2,Parenting style - Father,Authoritarian,High resilience,30,6,20,,,0.001
+Table 2,Parenting style - Father,Authoritarian,Low resilience,31,9,29.03,,,0.001
+Table 2,Parenting style - Father,Authoritarian,Healthy control,30,2,6.67,,,0.001
+Table 2,Parenting style - Father,Neglectful,High resilience,30,4,13.33,,,0.001
+Table 2,Parenting style - Father,Neglectful,Low resilience,31,1,3.22,,,0.001
+Table 2,Parenting style - Father,Neglectful,Healthy control,30,1,3.33,,,0.001
+Table 2,Parenting style - Father,Permissive,High resilience,30,9,30,,,0.001
+Table 2,Parenting style - Father,Permissive,Low resilience,31,9,29.03,,,0.001
+Table 2,Parenting style - Father,Permissive,Healthy control,30,1,3.33,,,0.001
+Table 2,Parenting style - Father,Other,High resilience,30,6,20,,,0.001
+Table 2,Parenting style - Father,Other,Low resilience,31,4,12.9,,,0.001
+Table 2,Parenting style - Father,Other,Healthy control,30,4,13.33,,,0.001
+Table 2,Parenting style - Mother,Authoritative,High resilience,30,14,46.67,,,0.001
+Table 2,Parenting style - Mother,Authoritative,Low resilience,31,11,35.48,,,0.001
+Table 2,Parenting style - Mother,Authoritative,Healthy control,30,22,73.33,,,0.001
+Table 2,Parenting style - Mother,Authoritarian,High resilience,30,4,13.33,,,0.001
+Table 2,Parenting style - Mother,Authoritarian,Low resilience,31,7,22.58,,,0.001
+Table 2,Parenting style - Mother,Authoritarian,Healthy control,30,6,20,,,0.001
+Table 2,Parenting style - Mother,Neglectful,High resilience,30,2,6.67,,,0.001
+Table 2,Parenting style - Mother,Neglectful,Low resilience,31,4,12.9,,,0.001
+Table 2,Parenting style - Mother,Neglectful,Healthy control,30,2,6.67,,,0.001
+Table 2,Parenting style - Mother,Permissive,High resilience,30,4,13.33,,,0.001
+Table 2,Parenting style - Mother,Permissive,Low resilience,31,6,19.35,,,0.001
+Table 2,Parenting style - Mother,Permissive,Healthy control,30,0,0,,,0.001
+Table 2,Parenting style - Mother,Other,High resilience,30,6,20,,,0.001
+Table 2,Parenting style - Mother,Other,Low resilience,31,3,9.68,,,0.001
+Table 2,Parenting style - Mother,Other,Healthy control,30,0,0,,,0.001
+Table 2,Parenting style - Caregivers,Authoritative,High resilience,30,1,3.33,,,<0.001
+Table 2,Parenting style - Caregivers,Authoritative,Low resilience,31,7,22.58,,,<0.001
+Table 2,Parenting style - Caregivers,Authoritative,Healthy control,30,14,46.67,,,<0.001
+Table 2,Parenting style - Caregivers,Authoritarian,High resilience,30,1,3.33,,,<0.001
+Table 2,Parenting style - Caregivers,Authoritarian,Low resilience,31,1,3.23,,,<0.001
+Table 2,Parenting style - Caregivers,Authoritarian,Healthy control,30,3,10,,,<0.001
+Table 2,Parenting style - Caregivers,Neglectful,High resilience,30,4,13.33,,,<0.001
+Table 2,Parenting style - Caregivers,Neglectful,Low resilience,31,3,9.67,,,<0.001
+Table 2,Parenting style - Caregivers,Neglectful,Healthy control,30,4,13.33,,,<0.001
+Table 2,Parenting style - Caregivers,Permissive,High resilience,30,13,43.33,,,<0.001
+Table 2,Parenting style - Caregivers,Permissive,Low resilience,31,8,25.8,,,<0.001
+Table 2,Parenting style - Caregivers,Permissive,Healthy control,30,1,3.33,,,<0.001
+Table 2,Parenting style - Caregivers,Other,High resilience,30,11,36.68,,,<0.001
+Table 2,Parenting style - Caregivers,Other,Low resilience,31,12,38.71,,,<0.001
+Table 2,Parenting style - Caregivers,Other,Healthy control,30,8,26.67,,,<0.001
+Table 2,Rank in study,<10%,High resilience,30,10,33.33,,,0.59
+Table 2,Rank in study,<10%,Low resilience,31,6,19.35,,,0.59
+Table 2,Rank in study,<10%,Healthy control,30,8,26.67,,,0.59
+Table 2,Rank in study,>=10%,High resilience,30,20,66.67,,,0.59
+Table 2,Rank in study,>=10%,Low resilience,31,25,80.65,,,0.59
+Table 2,Rank in study,>=10%,Healthy control,30,22,73.33,,,0.59
+Table 2,Drinking,Yes,High resilience,30,8,26.67,,,0.23
+Table 2,Drinking,Yes,Low resilience,31,12,38.71,,,0.23
+Table 2,Drinking,Yes,Healthy control,30,7,23.33,,,0.23
+Table 2,Smoking (as labelled in paper),,High resilience,30,28,93.33,,,0.47
+Table 2,Smoking (as labelled in paper),,Low resilience,31,28,90.32,,,0.47
+Table 2,Smoking (as labelled in paper),,Healthy control,30,29,96.67,,,0.47
