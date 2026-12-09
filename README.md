@@ -15,12 +15,15 @@ To test Markdown for Web content
 Datasets, supporting files, and resources for PSYC 3000.
 [Data Repo](https://github.com/Psyc3000A/Data)
 
-## Student Statistics Lab
+## Student Statistics Lab (SPyCES/SPySS)
 
 ### Main App
+[Open the Statistics Lab](https://spyces.streamlit.app)
+
+### Backup App1
 [Open the Statistics Lab](https://qcbm-spyss.share.connect.posit.cloud/)
 
-### Backup App
+### Backup App2
 [Open the Backup App](https://ahmadsohrabi1-spyss.share.connect.posit.cloud/)
 
 ### Backup App (not updated)
