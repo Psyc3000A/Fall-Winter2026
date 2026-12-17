@@ -18,12 +18,15 @@ Datasets, supporting files, and resources for PSYC 3000.
 ## Student Statistics Lab (SPyCES/SPySS)
 
 ### Main App
-[Open the Statistics Lab](https://spyces.streamlit.app)
+[Open the Statistics Lab](https://ahmadsohrabi-spyss.share.connect.posit.cloud)
 
 ### Backup App1
-[Open the Statistics Lab](https://qcbm-spyss.share.connect.posit.cloud/)
+[Open the Statistics Lab](https://spyces.streamlit.app)
 
 ### Backup App2
+[Open the Statistics Lab](https://qcbm-spyss.share.connect.posit.cloud/)
+
+### Backup App3
 [Open the Backup App](https://ahmadsohrabi1-spyss.share.connect.posit.cloud/)
 
 ### Backup App (not updated)
